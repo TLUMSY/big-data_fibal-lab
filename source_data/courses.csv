@@ -1,0 +1,11 @@
+course_id,course_name,category,is_mandatory,planned_hours,planned_cost_rub
+C001,Охрана труда и промышленная безопасность,Compliance,true,8,4500
+C002,Информационная безопасность для сотрудников,Compliance,true,4,2500
+C003,Excel для аналитики,Hard Skills,false,10,9000
+C004,Power BI основы,Hard Skills,false,12,12000
+C005,Коммуникации и обратная связь,Soft Skills,false,6,7000
+C006,Управление временем,Soft Skills,false,4,5000
+C007,Лидерство для руководителей,Management,false,16,18000
+C008,Управление проектами (основы),Management,false,12,15000
+C009,Lean / бережливое производство,Production,false,14,16000
+C010,Качество и 8D-подход,Production,false,10,11000

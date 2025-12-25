@@ -1,0 +1,11 @@
+whale_id,common_name_ru,common_name_en,scientific_name,species_group_id,max_length_m,weight_tons
+1,Жёлтопёрый тунец,Yellowfin tuna,Thunnus albacares,4,2.4,0.2
+2,Голубой тунец,Bluefin tuna,Thunnus thynnus,5,4.6,0.7
+3,Скумбрия атлантическая,Atlantic mackerel,Scomber scombrus,5,0.6,0.003
+4,Анчоус европейский,European anchovy,Engraulis encrasicolus,6,0.2,0.00005
+5,Сельдь атлантическая,Atlantic herring,Clupea harengus,7,0.45,0.002
+6,Ставрида,Atlantic horse mackerel,Trachurus trachurus,8,0.7,0.004
+7,Летучая рыба обыкновенная,Common flying fish,Exocoetus volitans,9,0.3,0.001
+8,Большеглазый тунец,Bigeye tuna,Thunnus obesus,4,2.5,0.21
+9,Индийская скумбрия,Indian mackerel,Rastrelliger kanagurta,5,0.35,0.002
+10,Сардина,Sardine,Sardina pilchardus,7,0.25,0.0008
